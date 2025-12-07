@@ -1,0 +1,52 @@
+The type of the file system is NTFS.
+Volume label is OS.
+
+WARNING!  /F parameter not specified.
+Running CHKDSK in read-only mode.
+
+Stage 1: Examining basic file system structure ...
+Progress: 0 of 468224 done; Stage:  0%; Total:  0%; ETA:   0:22:32    Progress: 15309 of 468224 done; Stage:  3%; Total:  1%; ETA:   0:22:15 .  Progress: 33373 of 468224 done; Stage:  7%; Total:  2%; ETA:   0:21:55 .. Progress: 48563 of 468224 done; Stage: 10%; Total:  4%; ETA:   0:00:33 ...Progress: 53992 of 468224 done; Stage: 11%; Total:  4%; ETA:   0:00:38    Progress: 68097 of 468224 done; Stage: 14%; Total:  6%; ETA:   0:00:38 .  Progress: 107854 of 468224 done; Stage: 23%; Total:  8%; ETA:   0:00:30 .. Progress: 134102 of 468224 done; Stage: 28%; Total: 11%; ETA:   0:00:27 ...Progress: 153233 of 468224 done; Stage: 32%; Total: 12%; ETA:   0:00:27    Progress: 180737 of 468224 done; Stage: 38%; Total: 14%; ETA:   0:00:25 .  Progress: 212225 of 468224 done; Stage: 45%; Total: 17%; ETA:   0:00:23 .. Progress: 227190 of 468224 done; Stage: 48%; Total: 18%; ETA:   0:00:23 ...Progress: 243597 of 468224 done; Stage: 52%; Total: 20%; ETA:   0:00:23    Progress: 290898 of 468224 done; Stage: 62%; Total: 24%; ETA:   0:00:20 .  Progress: 304124 of 468224 done; Stage: 64%; Total: 26%; ETA:   0:00:19 .. Progress: 310467 of 468224 done; Stage: 66%; Total: 26%; ETA:   0:00:20 ...Progress: 317215 of 468224 done; Stage: 67%; Total: 27%; ETA:   0:00:20    Progress: 329182 of 468224 done; Stage: 70%; Total: 27%; ETA:   0:00:20 .  Progress: 352207 of 468224 done; Stage: 75%; Total: 29%; ETA:   0:00:22 .. Progress: 408591 of 468224 done; Stage: 87%; Total: 33%; ETA:   0:00:19 ...Progress: 460289 of 468224 done; Stage: 98%; Total: 38%; ETA:   0:00:17    Progress: 468224 of 468224 done; Stage: 100%; Total: 38%; ETA:   0:00:15 .                                                                                                                                                                                  468224 file records processed.                                                        
+File verification completed.
+ Phase duration (File record verification): 9.71 seconds.
+Progress: 39424 of 39424 done; Stage: 100%; Total: 26%; ETA:   0:00:27 ..                                                                                                                                                                                 39424 large file records processed.                                   
+ Phase duration (Orphan file record recovery): 18.54 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 26%; ETA:   0:00:27 ...                                                                                                                                                                                0 bad file records processed.                                     
+ Phase duration (Bad file record checking): 0.04 milliseconds.
+
+Stage 2: Examining file name linkage ...
+Progress: 61698 of 645222 done; Stage:  9%; Total: 29%; ETA:   0:00:25    Progress: 123469 of 645222 done; Stage: 19%; Total: 33%; ETA:   0:00:22 .  Progress: 193486 of 645222 done; Stage: 29%; Total: 36%; ETA:   0:00:20 .. Progress: 279121 of 645222 done; Stage: 43%; Total: 40%; ETA:   0:00:17 ...Progress: 387721 of 645222 done; Stage: 60%; Total: 46%; ETA:   0:00:14    Progress: 487 of 487 done; Stage: 100%; Total: 50%; ETA:   0:00:12 .                                                                                                                                                                                  487 reparse records processed.                                      
+Progress: 469733 of 645222 done; Stage: 72%; Total: 51%; ETA:   0:00:12 .. Progress: 472467 of 645222 done; Stage: 73%; Total: 54%; ETA:   0:00:12 ...Progress: 474304 of 645222 done; Stage: 73%; Total: 56%; ETA:   0:00:11    Progress: 481204 of 645222 done; Stage: 74%; Total: 60%; ETA:   0:00:09 .  Progress: 487207 of 645222 done; Stage: 75%; Total: 60%; ETA:   0:00:09 .. Progress: 489490 of 645222 done; Stage: 75%; Total: 66%; ETA:   0:00:09 ...Progress: 493927 of 645222 done; Stage: 76%; Total: 67%; ETA:   0:00:07    Progress: 496774 of 645222 done; Stage: 76%; Total: 68%; ETA:   0:00:07 .  Progress: 498131 of 645222 done; Stage: 77%; Total: 68%; ETA:   0:00:07 .. Progress: 499861 of 645222 done; Stage: 77%; Total: 70%; ETA:   0:00:07 ...Progress: 501802 of 645222 done; Stage: 77%; Total: 71%; ETA:   0:00:07    Progress: 505130 of 645222 done; Stage: 78%; Total: 72%; ETA:   0:00:07 .  Progress: 506940 of 645222 done; Stage: 78%; Total: 73%; ETA:   0:00:07 .. Progress: 509407 of 645222 done; Stage: 78%; Total: 74%; ETA:   0:00:07 ...Progress: 511479 of 645222 done; Stage: 79%; Total: 74%; ETA:   0:00:07    Progress: 514905 of 645222 done; Stage: 79%; Total: 75%; ETA:   0:00:07 .  Progress: 521527 of 645222 done; Stage: 80%; Total: 76%; ETA:   0:00:06 .. Progress: 523031 of 645222 done; Stage: 81%; Total: 76%; ETA:   0:00:06 ...Progress: 527610 of 645222 done; Stage: 81%; Total: 77%; ETA:   0:00:06    Progress: 530512 of 645222 done; Stage: 82%; Total: 77%; ETA:   0:00:06 .  Progress: 539021 of 645222 done; Stage: 83%; Total: 78%; ETA:   0:00:06 .. Progress: 544824 of 645222 done; Stage: 84%; Total: 78%; ETA:   0:00:06 ...Progress: 550103 of 645222 done; Stage: 85%; Total: 78%; ETA:   0:00:06    Progress: 645222 of 645222 done; Stage: 100%; Total: 80%; ETA:   0:00:06 .                                                                                                                                                                                  645222 index entries processed.                                                       
+Index verification completed.
+ Phase duration (Index verification): 14.70 seconds.
+Progress: 1 of 0 done; Stage: 99%; Total: 80%; ETA:   0:00:06 .. Progress: 0 of 0 done; Stage: 99%; Total: 80%; ETA:   0:00:06 ...                                                                                                                                                                                0 unindexed files scanned.                                        
+ Phase duration (Orphan reconnection): 977.42 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 80%; ETA:   0:00:06                                                                                                                                                                                    0 unindexed files recovered to lost and found.                    
+ Phase duration (Orphan recovery to lost and found): 0.04 milliseconds.
+Progress: 487 of 487 done; Stage: 100%; Total: 80%; ETA:   0:00:06 .                                                                                                                                                                                  487 reparse records processed.                                      
+ Phase duration (Reparse point and Object ID verification): 2.62 milliseconds.
+
+Stage 3: Examining security descriptors ...
+Security descriptor verification completed.
+ Phase duration (Security descriptor verification): 38.63 milliseconds.
+Progress: 10 of 10 done; Stage: 100%; Total: 99%; ETA:   0:00:00 ..                                                                                                                                                                                 88500 data files processed.                                           
+ Phase duration (Data attribute verification): 0.04 milliseconds.
+CHKDSK is verifying Usn Journal...
+Progress: 0 of 4294 done; Stage:  0%; Total: 99%; ETA:   0:00:00 ...Progress: 4294 of 4294 done; Stage: 100%; Total: 97%; ETA:   0:00:00                                                                                                                                                                                    35182560 USN bytes processed.                                                           
+Usn Journal verification completed.
+ Phase duration (USN journal verification): 180.18 milliseconds.
+
+Windows has scanned the file system and found no problems.
+No further action is required.
+
+ 179975495 KB total disk space.
+ 106064604 KB in 292493 files.
+    224932 KB in 88501 indexes.
+         0 KB in bad sectors.
+    582427 KB in use by the system.
+     65536 KB occupied by the log file.
+  73103532 KB available on disk.
+
+      4096 bytes in each allocation unit.
+  44993873 total allocation units on disk.
+  18275883 allocation units available on disk.
+Total duration: 25.63 seconds (25638 ms).
